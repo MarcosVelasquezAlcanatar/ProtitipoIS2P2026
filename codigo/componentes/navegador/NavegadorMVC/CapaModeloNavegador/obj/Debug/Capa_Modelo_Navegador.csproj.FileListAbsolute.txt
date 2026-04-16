@@ -1,0 +1,5 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\bin\Debug\Capa_Modelo_Navegador.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\bin\Debug\Capa_Modelo_Navegador.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\obj\Debug\Capa_Modelo_Navegador.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\obj\Debug\Capa_Modelo_Navegador.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\navegador\NavegadorMVC\CapaModeloNavegador\obj\Debug\Capa_Modelo_Navegador.pdb

@@ -1,0 +1,9 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\INVENTARIO\Proceso 5 Transacciones de Inventario Pedro Ibañez\P5MovInvPedroIbañez\Capa_Controlador_Mov_Inv\obj\Debug\Capa_Controlador_Mov_Inv.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\INVENTARIO\Proceso 5 Transacciones de Inventario Pedro Ibañez\P5MovInvPedroIbañez\Capa_Controlador_Mov_Inv\bin\Debug\Capa_Controlador_Mov_Inv.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\INVENTARIO\Proceso 5 Transacciones de Inventario Pedro Ibañez\P5MovInvPedroIbañez\Capa_Controlador_Mov_Inv\bin\Debug\Capa_Controlador_Mov_Inv.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\INVENTARIO\Proceso 5 Transacciones de Inventario Pedro Ibañez\P5MovInvPedroIbañez\Capa_Controlador_Mov_Inv\bin\Debug\Capa_Modelo_Mov_Inv.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\INVENTARIO\Proceso 5 Transacciones de Inventario Pedro Ibañez\P5MovInvPedroIbañez\Capa_Controlador_Mov_Inv\bin\Debug\Capa_Modelo_Mov_Inv.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\INVENTARIO\Proceso 5 Transacciones de Inventario Pedro Ibañez\P5MovInvPedroIbañez\Capa_Controlador_Mov_Inv\obj\Debug\Capa_Controlador_Mov_Inv.csproj.CopyComplete
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\INVENTARIO\Proceso 5 Transacciones de Inventario Pedro Ibañez\P5MovInvPedroIbañez\Capa_Controlador_Mov_Inv\obj\Debug\Capa_Controlador_Mov_Inv.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\INVENTARIO\Proceso 5 Transacciones de Inventario Pedro Ibañez\P5MovInvPedroIbañez\Capa_Controlador_Mov_Inv\obj\Debug\Capa_Controlador_Mov_Inv.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\INVENTARIO\Proceso 5 Transacciones de Inventario Pedro Ibañez\P5MovInvPedroIbañez\Capa_Controlador_Mov_Inv\obj\Debug\Capa_Controlador_Mov_Inv.csproj.AssemblyReference.cache

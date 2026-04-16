@@ -1,0 +1,6 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Orden_Produccion\Capa_Modelo_OrdenProduccion\bin\Debug\Capa_Modelo_OrdenProduccion.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Orden_Produccion\Capa_Modelo_OrdenProduccion\bin\Debug\Capa_Modelo_OrdenProduccion.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Orden_Produccion\Capa_Modelo_OrdenProduccion\obj\Debug\Capa_Modelo_OrdenProduccion.csproj.AssemblyReference.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Orden_Produccion\Capa_Modelo_OrdenProduccion\obj\Debug\Capa_Modelo_OrdenProduccion.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Orden_Produccion\Capa_Modelo_OrdenProduccion\obj\Debug\Capa_Modelo_OrdenProduccion.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Orden_Produccion\Capa_Modelo_OrdenProduccion\obj\Debug\Capa_Modelo_OrdenProduccion.pdb

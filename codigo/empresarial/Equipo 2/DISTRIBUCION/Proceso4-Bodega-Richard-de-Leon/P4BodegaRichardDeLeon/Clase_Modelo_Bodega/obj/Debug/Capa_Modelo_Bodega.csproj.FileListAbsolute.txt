@@ -1,0 +1,6 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\DISTRIBUCION\Proceso4-Bodega-Richard-de-Leon\P4BodegaRichardDeLeon\Clase_Modelo_Bodega\bin\Debug\Capa_Modelo_Bodega.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\DISTRIBUCION\Proceso4-Bodega-Richard-de-Leon\P4BodegaRichardDeLeon\Clase_Modelo_Bodega\bin\Debug\Capa_Modelo_Bodega.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\DISTRIBUCION\Proceso4-Bodega-Richard-de-Leon\P4BodegaRichardDeLeon\Clase_Modelo_Bodega\obj\Debug\Capa_Modelo_Bodega.csproj.AssemblyReference.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\DISTRIBUCION\Proceso4-Bodega-Richard-de-Leon\P4BodegaRichardDeLeon\Clase_Modelo_Bodega\obj\Debug\Capa_Modelo_Bodega.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\DISTRIBUCION\Proceso4-Bodega-Richard-de-Leon\P4BodegaRichardDeLeon\Clase_Modelo_Bodega\obj\Debug\Capa_Modelo_Bodega.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\DISTRIBUCION\Proceso4-Bodega-Richard-de-Leon\P4BodegaRichardDeLeon\Clase_Modelo_Bodega\obj\Debug\Capa_Modelo_Bodega.pdb

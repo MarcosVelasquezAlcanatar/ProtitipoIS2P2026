@@ -1,0 +1,10 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Frm_facturas\bin\Debug\Frm_facturas.exe.config
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Frm_facturas\bin\Debug\Frm_facturas.exe
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Frm_facturas\bin\Debug\Frm_facturas.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Frm_facturas\obj\Debug\Frm_facturas.csproj.AssemblyReference.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Frm_facturas\obj\Debug\Frm_facturas.Form1.resources
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Frm_facturas\obj\Debug\Frm_facturas.Properties.Resources.resources
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Frm_facturas\obj\Debug\Frm_facturas.csproj.GenerateResource.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Frm_facturas\obj\Debug\Frm_facturas.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Frm_facturas\obj\Debug\Frm_facturas.exe
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Frm_facturas\obj\Debug\Frm_facturas.pdb

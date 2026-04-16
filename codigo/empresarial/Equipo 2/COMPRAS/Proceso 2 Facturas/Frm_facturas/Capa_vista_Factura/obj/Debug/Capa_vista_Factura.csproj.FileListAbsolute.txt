@@ -1,0 +1,9 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_vista_Factura\bin\Debug\Capa_vista_Factura.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_vista_Factura\bin\Debug\Capa_vista_Factura.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_vista_Factura\obj\Debug\Capa_vista_Factura.csproj.AssemblyReference.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_vista_Factura\obj\Debug\Capa_vista_Factura.Frm_factura.resources
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_vista_Factura\obj\Debug\Capa_vista_Factura.Properties.Resources.resources
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_vista_Factura\obj\Debug\Capa_vista_Factura.csproj.GenerateResource.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_vista_Factura\obj\Debug\Capa_vista_Factura.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_vista_Factura\obj\Debug\Capa_vista_Factura.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_vista_Factura\obj\Debug\Capa_vista_Factura.pdb
