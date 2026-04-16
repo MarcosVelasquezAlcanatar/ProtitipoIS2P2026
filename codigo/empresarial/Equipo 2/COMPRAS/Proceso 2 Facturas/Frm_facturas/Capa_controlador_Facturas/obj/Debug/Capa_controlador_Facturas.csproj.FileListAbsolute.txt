@@ -1,0 +1,6 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_controlador_Facturas\bin\Debug\Capa_controlador_Facturas.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_controlador_Facturas\bin\Debug\Capa_controlador_Facturas.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_controlador_Facturas\obj\Debug\Capa_controlador_Facturas.csproj.AssemblyReference.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_controlador_Facturas\obj\Debug\Capa_controlador_Facturas.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_controlador_Facturas\obj\Debug\Capa_controlador_Facturas.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_controlador_Facturas\obj\Debug\Capa_controlador_Facturas.pdb

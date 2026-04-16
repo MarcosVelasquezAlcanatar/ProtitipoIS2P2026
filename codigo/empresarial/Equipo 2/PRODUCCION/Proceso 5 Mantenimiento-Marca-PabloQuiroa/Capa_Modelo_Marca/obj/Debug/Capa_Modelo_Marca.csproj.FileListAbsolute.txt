@@ -1,0 +1,5 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Proceso 5 Mantenimiento-Marca-PabloQuiroa\Capa_Modelo_Marca\bin\Debug\Capa_Modelo_Marca.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Proceso 5 Mantenimiento-Marca-PabloQuiroa\Capa_Modelo_Marca\bin\Debug\Capa_Modelo_Marca.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Proceso 5 Mantenimiento-Marca-PabloQuiroa\Capa_Modelo_Marca\obj\Debug\Capa_Modelo_Marca.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Proceso 5 Mantenimiento-Marca-PabloQuiroa\Capa_Modelo_Marca\obj\Debug\Capa_Modelo_Marca.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\PRODUCCION\Proceso 5 Mantenimiento-Marca-PabloQuiroa\Capa_Modelo_Marca\obj\Debug\Capa_Modelo_Marca.pdb

@@ -1,0 +1,5 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\VENTAS\Proceso 1Ventas-Ernesto Samayoa y Brandon Hernandez\VentasMvc\Capa_Modelo_Ventas\bin\Debug\Capa_Modelo_Ventas.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\VENTAS\Proceso 1Ventas-Ernesto Samayoa y Brandon Hernandez\VentasMvc\Capa_Modelo_Ventas\bin\Debug\Capa_Modelo_Ventas.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\VENTAS\Proceso 1Ventas-Ernesto Samayoa y Brandon Hernandez\VentasMvc\Capa_Modelo_Ventas\obj\Debug\Capa_Modelo_Ventas.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\VENTAS\Proceso 1Ventas-Ernesto Samayoa y Brandon Hernandez\VentasMvc\Capa_Modelo_Ventas\obj\Debug\Capa_Modelo_Ventas.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\VENTAS\Proceso 1Ventas-Ernesto Samayoa y Brandon Hernandez\VentasMvc\Capa_Modelo_Ventas\obj\Debug\Capa_Modelo_Ventas.pdb

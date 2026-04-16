@@ -1,0 +1,13 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\Capa_Modelo_Reporteador.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\Capa_Modelo_Reporteador.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.csproj.CopyComplete
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\reporteador\reporteador\Capa_Modelo_Reporteador\obj\Debug\Capa_Modelo_Reporteador.pdb

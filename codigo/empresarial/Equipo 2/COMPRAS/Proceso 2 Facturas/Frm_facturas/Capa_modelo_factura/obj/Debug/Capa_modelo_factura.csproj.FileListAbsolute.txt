@@ -1,0 +1,6 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_modelo_factura\bin\Debug\Capa_modelo_factura.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_modelo_factura\bin\Debug\Capa_modelo_factura.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_modelo_factura\obj\Debug\Capa_modelo_factura.csproj.AssemblyReference.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_modelo_factura\obj\Debug\Capa_modelo_factura.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_modelo_factura\obj\Debug\Capa_modelo_factura.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\empresarial\Equipo 2\COMPRAS\Proceso 2 Facturas\Frm_facturas\Capa_modelo_factura\obj\Debug\Capa_modelo_factura.pdb

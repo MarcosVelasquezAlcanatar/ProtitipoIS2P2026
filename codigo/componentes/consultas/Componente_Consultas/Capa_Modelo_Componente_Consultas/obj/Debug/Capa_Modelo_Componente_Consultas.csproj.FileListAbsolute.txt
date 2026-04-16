@@ -1,0 +1,6 @@
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\consultas\Componente_Consultas\Capa_Modelo_Componente_Consultas\bin\Debug\Capa_Modelo_Componente_Consultas.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\consultas\Componente_Consultas\Capa_Modelo_Componente_Consultas\bin\Debug\Capa_Modelo_Componente_Consultas.pdb
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\consultas\Componente_Consultas\Capa_Modelo_Componente_Consultas\obj\Debug\Capa_Modelo_Componente_Consultas.csproj.AssemblyReference.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\consultas\Componente_Consultas\Capa_Modelo_Componente_Consultas\obj\Debug\Capa_Modelo_Componente_Consultas.csproj.CoreCompileInputs.cache
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\consultas\Componente_Consultas\Capa_Modelo_Componente_Consultas\obj\Debug\Capa_Modelo_Componente_Consultas.dll
+C:\Users\Silvia Alcantara\is2k26pf\codigo\componentes\consultas\Componente_Consultas\Capa_Modelo_Componente_Consultas\obj\Debug\Capa_Modelo_Componente_Consultas.pdb
